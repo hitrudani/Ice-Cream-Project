@@ -50,7 +50,7 @@ if (isset($_POST['delete_item'])) {
             <p>Browse and manage all the items you've added to your wihslist. Keep <br> track of your favorite products
                 and make it easier to purchase them later.</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>Wishlist
             </span>
         </div>

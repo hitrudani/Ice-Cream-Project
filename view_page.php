@@ -33,7 +33,7 @@ include 'components/add_cart.php';
             <h1>Product detail</h1>
             <p>Discover all the information you need about the product you are interested in <br> Explore features, specification, and pricing to help you make informed decision.</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>Product detail
             </span>
         </div>

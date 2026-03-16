@@ -52,7 +52,7 @@ purchased, keep track order and manage your purchases with ease.
 </p>
 
 <span>
-<a href="home.php">home</a>
+<a href="index.php">home</a>
 <i class="bx bx-right-arrow-alt"></i>order details
 </span>
 

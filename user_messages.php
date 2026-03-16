@@ -32,7 +32,7 @@ if(isset($_COOKIE['user_id'])){
    <div class="detail">
       <h1>My Messages</h1>
       <span>
-         <a href="home.php">Home</a>
+         <a href="index.php">Home</a>
          <i class="bx bx-right-arrow-alt"></i>Messages
       </span>
    </div>

@@ -39,7 +39,7 @@ $total_message = $select_message->rowCount();
             <p> View and manage your account information all in one place.<br> Keep your details updated for a
                 personalized experience.</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>login
             </span>
         </div>

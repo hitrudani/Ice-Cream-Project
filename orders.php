@@ -31,7 +31,7 @@ if (isset($_COOKIE['user_id'])) {
             <h1>My Orders</h1>
             <p>View and manage all of your orders in one place. <br> You can track the status of your orders, view order details, and more.</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>login
             </span>
         </div>

@@ -57,7 +57,7 @@ if (isset($_POST['send_message'])) {
             <h1>Contact us page</h1>
             <p>Have any questions or need support? Feel free to reach out to us. <br> Our team is here to help with any inquiries or assistance you need.</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>Contact us page
             </span>
         </div>

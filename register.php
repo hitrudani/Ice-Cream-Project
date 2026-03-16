@@ -80,7 +80,7 @@ if (isset($_POST['submit'])) {
             <p>join us today to get access to exclusive offers,features,and more. It's quick and <br> easy to create an
                 account, and you'll be able to enjoy all the benefits we have to offer</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>register
             </span>
         </div>

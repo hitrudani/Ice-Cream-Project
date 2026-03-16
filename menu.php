@@ -31,7 +31,7 @@ include'components/add_cart.php';
             <h1>Our Shop</h1>
             <p>Explore our wide range of products. Whether you're looking for new arrivals, <br> bestseller, or exclusive items, we have something for everyone. Shop now and enjoy great deals.</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>Our Shop
             </span>
         </div>

@@ -33,7 +33,7 @@ include 'components/add_cart.php';
             <h1>Search Product</h1>
             <p>Find your favorite product easily with our search functionality.</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>Search Product
             </span>
         </div>

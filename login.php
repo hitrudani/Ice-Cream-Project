@@ -23,7 +23,7 @@ if (isset($_POST['submit'])) {
     $row = $select_user->fetch(PDO::FETCH_ASSOC);
     if ($select_user->rowCount() > 0) {
         setcookie('user_id', $row['user_id'], time() + 60 * 60 * 24 * 30, '/');
-        header('location: home.php');
+        header('location: index.php');
         exit();
     } else {
         $warning_msg[] = 'Incorrect email or password!';
@@ -53,7 +53,7 @@ if (isset($_POST['submit'])) {
             <h1>Register</h1>
             <p>Please log in to access your account and enjoy all the features <br> our site has to offer. If you don't have an account yet,feel free to sign up!</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>login
             </span>
         </div>

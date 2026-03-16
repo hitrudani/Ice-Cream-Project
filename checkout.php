@@ -91,7 +91,7 @@ if (isset($_POST['place_order'])) {
             <p>You’re moments away from pure bliss. Review your order, confirm your details, and get ready—our
                 hand-churned treats are headed your way. <br> Happiness is officially on its way to you!</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>checkout
             </span>
         </div>

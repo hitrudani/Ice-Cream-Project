@@ -117,7 +117,7 @@ if (isset($_POST['submit'])) {
             <h1>Update Profile</h1>
             <p> Keep Your account information up to date. Edit your personal details to <br>ensure accurate and seamless service whenever you interact with your platform.</p>
             <span>
-                <a href="home.php">home</a>
+                <a href="index.php">home</a>
                 <i class="bx bx-right-arrow-alt"></i>login
             </span>
         </div>

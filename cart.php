@@ -72,7 +72,7 @@ if (isset($_POST['empty_cart'])) {
             <h1>Cart</h1>
             <p>Your shopping cart is where you can review and manage the items you've selected. Easily adjust quantities, remove products, or proceed to checkout.</p>
             <span>
-                <a href="home.php">Home</a>
+                <a href="index.php">Home</a>
                 <i class="bx bx-right-arrow-alt"></i>Cart
             </span>
         </div>
